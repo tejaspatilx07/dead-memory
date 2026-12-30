@@ -1,0 +1,25 @@
+# Local machine and editor state
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# If the recovered source uses Node tooling
+node_modules/
+dist/
+build/
+coverage/
+.npm/
+*.log
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+tmp/
+temp/
+.cache/
